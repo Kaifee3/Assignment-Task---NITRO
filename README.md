@@ -89,55 +89,14 @@ curl -X POST http://localhost:8080/upload \
   -F "file=@/path/to/test.pdf"
 Fetch Files
 curl http://localhost:8080/files
-📬 Postman Collection
-Import this JSON into Postman:
 
-{
-  "info": {
-    "name": "File Upload API",
-    "_postman_id": "12345678-abcd-efgh-ijkl-987654321000",
-    "description": "API collection for testing file upload system",
-    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
-  },
-  "item": [
-    {
-      "name": "Upload File",
-      "request": {
-        "method": "POST",
-        "header": [],
-        "body": {
-          "mode": "formdata",
-          "formdata": [
-            {
-              "key": "file",
-              "type": "file",
-              "src": "/path/to/test.pdf"
-            }
-          ]
-        },
-        "url": {
-          "raw": "http://localhost:8080/upload",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["upload"]
-        }
-      }
-    },
-    {
-      "name": "Fetch Files",
-      "request": {
-        "method": "GET",
-        "header": [],
-        "url": {
-          "raw": "http://localhost:8080/files",
-          "protocol": "http",
-          "host": ["localhost"],
-          "port": "8080",
-          "path": ["files"]
-        }
-      }
-    }
-  ]
-}
+
+
+## For Cheing in backend 
+step1: mongosh
+step2: show dbs
+step3: use file_backend
+step4: show collections
+step5:db.files.find()
+
 With this setup, your evaluator can clone, run, and test your project directly.
